@@ -1,0 +1,27 @@
+{
+  "devices": [
+    {
+      "arch": "x64",
+      "dshVersion": "0.2.2-rc.5",
+      "id": "dev-ae436a50f8550219",
+      "lastCommit": "e06efc9169de3c273d0f589f883c2a13f0a92b55",
+      "lastResult": "ok",
+      "lastSyncAt": "2026-12-05T02:07:09.953Z",
+      "name": "K",
+      "platform": "win32",
+      "pluginVersion": "0.3.2",
+      "updatedAt": "2026-12-05T02:07:09.953Z"
+    }
+  ],
+  "generator": {
+    "name": "dsh-plugins-git-sync",
+    "version": "0.3.2"
+  },
+  "profiles": {
+    "desktop": {
+      "pluginCount": 8
+    }
+  },
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-05T02:07:09.953Z"
+}
