@@ -2,20 +2,13 @@
   "plugins": {
     "dock-editor": {
       "builtIn": false,
-      "displayName": "dock-editor",
       "enabled": false,
       "id": "dock-editor",
       "installSpec": "dock-editor@0.2.3",
       "name": "dock-editor",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": false,
-          "moduleName": "dock-editor",
-          "rowId": "dock-editor"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
@@ -23,21 +16,13 @@
     },
     "dsh-better-sidebar": {
       "builtIn": false,
-      "displayName": "Better Sidebar",
       "enabled": true,
       "id": "dsh-better-sidebar",
       "installSpec": "dsh-better-sidebar@0.35.1",
       "name": "dsh-better-sidebar",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:better-sidebar",
-          "moduleName": "dsh-better-sidebar",
-          "rowId": "better-sidebar"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
@@ -45,21 +30,13 @@
     },
     "dsh-connect-workbuddy": {
       "builtIn": false,
-      "displayName": "dsh-connect-workbuddy",
       "enabled": true,
       "id": "dsh-connect-workbuddy",
       "installSpec": "dsh-connect-workbuddy@5.40.0",
       "name": "dsh-connect-workbuddy",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:dsh-connect-workbuddy",
-          "moduleName": "dsh-connect-workbuddy",
-          "rowId": "dsh-connect-workbuddy"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
@@ -67,21 +44,13 @@
     },
     "dsh-cost-meter": {
       "builtIn": false,
-      "displayName": "dsh-cost-meter",
       "enabled": true,
       "id": "dsh-cost-meter",
       "installSpec": "dsh-cost-meter@1.9.116",
       "name": "dsh-cost-meter",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:cost-meter",
-          "moduleName": "dsh-cost-meter",
-          "rowId": "cost-meter"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
@@ -94,13 +63,13 @@
       "id": "dsh-genui",
       "installSpec": null,
       "name": "dsh-genui",
-      "origin": "npm",
+      "origin": "unknown",
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:33:10.735Z",
-      "updatedBy": "dev-ae436a50f8550219",
-      "version": "0.3.4"
+      "updatedAt": "2026-12-15T07:34:11.318Z",
+      "updatedBy": "",
+      "version": null
     },
     "dsh-js-clean": {
       "builtIn": false,
@@ -112,27 +81,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:28:48.956Z",
+      "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.1"
     },
     "dsh-memvault": {
       "builtIn": false,
-      "displayName": "MemVault memory bridge",
       "enabled": true,
       "id": "dsh-memvault",
       "installSpec": "dsh-memvault@0.12.2",
       "name": "dsh-memvault",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:memvault-core-context",
-          "moduleName": "dsh-memvault",
-          "rowId": "memvault-core-context"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
@@ -145,13 +106,34 @@
       "id": "dsh-pet",
       "installSpec": null,
       "name": "dsh-pet",
-      "origin": "npm",
+      "origin": "unknown",
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:33:10.735Z",
+      "updatedAt": "2026-12-15T07:34:11.318Z",
+      "updatedBy": "",
+      "version": null
+    },
+    "dsh-plugin": {
+      "builtIn": false,
+      "displayName": "dsh-plugin",
+      "enabled": false,
+      "id": "dsh-plugin",
+      "installSpec": "dsh-plugin@2.4.4",
+      "name": "dsh-plugin",
+      "origin": "npm",
+      "pathOnly": false,
+      "rows": [
+        {
+          "enabled": false,
+          "moduleName": "dsh-plugin",
+          "rowId": "dsh-plugin"
+        }
+      ],
+      "syncable": true,
+      "updatedAt": "2026-12-15T07:34:11.320Z",
       "updatedBy": "dev-ae436a50f8550219",
-      "version": "0.4.9"
+      "version": "2.4.4"
     },
     "dsh-qoder-connect": {
       "builtIn": false,
@@ -163,12 +145,12 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:28:48.956Z",
+      "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.16"
     }
   },
   "profile": "desktop",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T07:33:10.735Z"
+  "updatedAt": "2026-12-15T07:34:11.320Z"
 }
