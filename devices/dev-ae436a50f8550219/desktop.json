@@ -1,5 +1,5 @@
 {
-  "baseCommit": "8aab9fbf10e7da8c4f17ecac4a271da302bf8e24",
+  "baseCommit": "b4a5de2cbfca1ca40b1b6eac76d8235bb3996e08",
   "device": {
     "arch": "x64",
     "dshVersion": "0.2.2-rc.5",
@@ -10,7 +10,7 @@
   },
   "plugins": {
     "dock-editor": {
-      "enabled": true,
+      "enabled": false,
       "id": "dock-editor",
       "installSpec": "dock-editor@0.2.3",
       "origin": "npm",
@@ -19,7 +19,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:28:48.956Z",
+      "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.3",
       "versionPolicy": "track"
@@ -27,35 +27,35 @@
     "dsh-better-sidebar": {
       "enabled": true,
       "id": "dsh-better-sidebar",
-      "installSpec": "dsh-better-sidebar@0.33.0",
+      "installSpec": "dsh-better-sidebar@0.35.1",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:28:48.956Z",
+      "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
-      "version": "0.33.0",
+      "version": "0.35.1",
       "versionPolicy": "track"
     },
     "dsh-connect-workbuddy": {
       "enabled": true,
       "id": "dsh-connect-workbuddy",
-      "installSpec": "dsh-connect-workbuddy@5.39.1",
+      "installSpec": "dsh-connect-workbuddy@5.40.0",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:28:48.956Z",
+      "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
-      "version": "5.39.1",
+      "version": "5.40.0",
       "versionPolicy": "track"
     },
     "dsh-cost-meter": {
-      "enabled": false,
+      "enabled": true,
       "id": "dsh-cost-meter",
       "installSpec": "dsh-cost-meter@1.9.116",
       "origin": "npm",
@@ -64,24 +64,9 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:28:48.956Z",
+      "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "1.9.116",
-      "versionPolicy": "track"
-    },
-    "dsh-genui": {
-      "enabled": true,
-      "id": "dsh-genui",
-      "installSpec": "dsh-genui@0.3.4",
-      "origin": "npm",
-      "pinnedVersion": null,
-      "scope": {
-        "mode": "all"
-      },
-      "syncable": true,
-      "updatedAt": "2026-12-15T07:28:48.956Z",
-      "updatedBy": "dev-ae436a50f8550219",
-      "version": "0.3.4",
       "versionPolicy": "track"
     },
     "dsh-js-clean": {
@@ -94,7 +79,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:28:48.956Z",
+      "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.1",
       "versionPolicy": "track"
@@ -102,31 +87,16 @@
     "dsh-memvault": {
       "enabled": true,
       "id": "dsh-memvault",
-      "installSpec": "dsh-memvault@0.11.1",
+      "installSpec": "dsh-memvault@0.12.2",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:28:48.956Z",
+      "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
-      "version": "0.11.1",
-      "versionPolicy": "track"
-    },
-    "dsh-pet": {
-      "enabled": false,
-      "id": "dsh-pet",
-      "installSpec": "dsh-pet@0.4.9",
-      "origin": "npm",
-      "pinnedVersion": null,
-      "scope": {
-        "mode": "all"
-      },
-      "syncable": true,
-      "updatedAt": "2026-12-15T07:28:48.956Z",
-      "updatedBy": "dev-ae436a50f8550219",
-      "version": "0.4.9",
+      "version": "0.12.2",
       "versionPolicy": "track"
     },
     "dsh-qoder-connect": {
@@ -139,21 +109,32 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:28:48.956Z",
+      "updatedAt": "2026-12-15T07:33:10.735Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.16",
       "versionPolicy": "track"
     }
   },
   "profile": "desktop",
-  "removed": [],
+  "removed": [
+    {
+      "at": "2026-12-15T07:33:10.735Z",
+      "id": "dsh-genui",
+      "name": "dsh-genui"
+    },
+    {
+      "at": "2026-12-15T07:33:10.735Z",
+      "id": "dsh-pet",
+      "name": "dsh-pet"
+    }
+  ],
   "schemaVersion": 2,
   "skills": {},
   "status": {
     "lastError": null,
     "lastResult": "ok",
-    "lastSyncAt": "2026-12-15T07:28:48.956Z",
+    "lastSyncAt": "2026-12-15T07:33:10.735Z",
     "pendingActivation": []
   },
-  "updatedAt": "2026-12-15T07:28:48.956Z"
+  "updatedAt": "2026-12-15T07:33:10.735Z"
 }
