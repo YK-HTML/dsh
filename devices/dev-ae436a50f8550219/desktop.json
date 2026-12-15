@@ -1,5 +1,5 @@
 {
-  "baseCommit": "18271240720bed50c7491c85168bf3864f15fcd2",
+  "baseCommit": "141a6a937e6a05e69ce8ab97b03327ac04a9345d",
   "device": {
     "arch": "x64",
     "dshVersion": "0.2.2-rc.5",
@@ -9,6 +9,36 @@
     "pluginVersion": "0.3.2"
   },
   "plugins": {
+    "@nanmicoder/dsh-agent-teams": {
+      "enabled": true,
+      "id": "@nanmicoder/dsh-agent-teams",
+      "installSpec": "@nanmicoder/dsh-agent-teams@0.1.34",
+      "origin": "npm",
+      "pinnedVersion": null,
+      "scope": {
+        "mode": "all"
+      },
+      "syncable": true,
+      "updatedAt": "2026-12-15T07:57:19.613Z",
+      "updatedBy": "dev-ae436a50f8550219",
+      "version": "0.1.34",
+      "versionPolicy": "track"
+    },
+    "billion-context": {
+      "enabled": true,
+      "id": "billion-context",
+      "installSpec": "billion-context@0.1.219",
+      "origin": "npm",
+      "pinnedVersion": null,
+      "scope": {
+        "mode": "all"
+      },
+      "syncable": true,
+      "updatedAt": "2026-12-15T07:57:19.613Z",
+      "updatedBy": "dev-ae436a50f8550219",
+      "version": "0.1.219",
+      "versionPolicy": "track"
+    },
     "dock-editor": {
       "enabled": false,
       "id": "dock-editor",
@@ -19,9 +49,24 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:34:11.320Z",
+      "updatedAt": "2026-12-15T07:57:19.613Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.3",
+      "versionPolicy": "track"
+    },
+    "ds-harness-remote": {
+      "enabled": true,
+      "id": "ds-harness-remote",
+      "installSpec": "ds-harness-remote@0.6.11",
+      "origin": "npm",
+      "pinnedVersion": null,
+      "scope": {
+        "mode": "all"
+      },
+      "syncable": true,
+      "updatedAt": "2026-12-15T07:57:19.613Z",
+      "updatedBy": "dev-ae436a50f8550219",
+      "version": "0.6.11",
       "versionPolicy": "track"
     },
     "dsh-better-sidebar": {
@@ -34,7 +79,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:34:11.320Z",
+      "updatedAt": "2026-12-15T07:57:19.613Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.35.1",
       "versionPolicy": "track"
@@ -49,7 +94,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:34:11.320Z",
+      "updatedAt": "2026-12-15T07:57:19.613Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "5.40.0",
       "versionPolicy": "track"
@@ -64,7 +109,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:34:11.320Z",
+      "updatedAt": "2026-12-15T07:57:19.613Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "1.9.116",
       "versionPolicy": "track"
@@ -79,7 +124,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:34:11.320Z",
+      "updatedAt": "2026-12-15T07:57:19.613Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.1",
       "versionPolicy": "track"
@@ -94,24 +139,24 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:34:11.320Z",
+      "updatedAt": "2026-12-15T07:57:19.613Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.12.2",
       "versionPolicy": "track"
     },
     "dsh-plugin": {
-      "enabled": false,
+      "enabled": true,
       "id": "dsh-plugin",
-      "installSpec": "dsh-plugin@2.4.4",
+      "installSpec": "dsh-plugin@2.4.5",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:34:11.320Z",
+      "updatedAt": "2026-12-15T07:57:19.613Z",
       "updatedBy": "dev-ae436a50f8550219",
-      "version": "2.4.4",
+      "version": "2.4.5",
       "versionPolicy": "track"
     },
     "dsh-qoder-connect": {
@@ -124,7 +169,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:34:11.320Z",
+      "updatedAt": "2026-12-15T07:57:19.613Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.16",
       "versionPolicy": "track"
@@ -148,8 +193,8 @@
   "status": {
     "lastError": null,
     "lastResult": "ok",
-    "lastSyncAt": "2026-12-15T07:34:11.320Z",
+    "lastSyncAt": "2026-12-15T07:57:19.613Z",
     "pendingActivation": []
   },
-  "updatedAt": "2026-12-15T07:34:11.320Z"
+  "updatedAt": "2026-12-15T07:57:19.613Z"
 }

@@ -1,5 +1,55 @@
 {
   "plugins": {
+    "@nanmicoder/dsh-agent-teams": {
+      "builtIn": false,
+      "displayName": "AgentTeams",
+      "enabled": true,
+      "id": "@nanmicoder/dsh-agent-teams",
+      "installSpec": "@nanmicoder/dsh-agent-teams@0.1.34",
+      "name": "@nanmicoder/dsh-agent-teams",
+      "origin": "npm",
+      "pathOnly": false,
+      "rows": [
+        {
+          "enabled": true,
+          "entryId": "include:agent-teams",
+          "moduleName": "@nanmicoder/dsh-agent-teams",
+          "rowId": "agent-teams"
+        }
+      ],
+      "syncable": true,
+      "updatedAt": "2026-12-15T07:57:19.613Z",
+      "updatedBy": "dev-ae436a50f8550219",
+      "version": "0.1.34"
+    },
+    "billion-context": {
+      "builtIn": false,
+      "displayName": "billion-context",
+      "enabled": true,
+      "id": "billion-context",
+      "installSpec": "billion-context@0.1.219",
+      "name": "billion-context",
+      "origin": "npm",
+      "pathOnly": false,
+      "rows": [
+        {
+          "enabled": true,
+          "entryId": "include:bili-native",
+          "moduleName": "billion-context",
+          "rowId": "bili-native"
+        },
+        {
+          "enabled": true,
+          "entryId": "include:bili-compaction-gate",
+          "moduleName": "billion-context/dsh-compaction-gate",
+          "rowId": "bili-compaction-gate"
+        }
+      ],
+      "syncable": true,
+      "updatedAt": "2026-12-15T07:57:19.613Z",
+      "updatedBy": "dev-ae436a50f8550219",
+      "version": "0.1.219"
+    },
     "dock-editor": {
       "builtIn": false,
       "enabled": false,
@@ -10,9 +60,31 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:33:10.735Z",
+      "updatedAt": "2026-12-15T07:34:11.320Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.3"
+    },
+    "ds-harness-remote": {
+      "builtIn": false,
+      "displayName": "DS Harness Remote",
+      "enabled": true,
+      "id": "ds-harness-remote",
+      "installSpec": "ds-harness-remote@0.6.11",
+      "name": "ds-harness-remote",
+      "origin": "npm",
+      "pathOnly": false,
+      "rows": [
+        {
+          "enabled": true,
+          "entryId": "include:ds-harness-remote",
+          "moduleName": "ds-harness-remote",
+          "rowId": "ds-harness-remote"
+        }
+      ],
+      "syncable": true,
+      "updatedAt": "2026-12-15T07:57:19.613Z",
+      "updatedBy": "dev-ae436a50f8550219",
+      "version": "0.6.11"
     },
     "dsh-better-sidebar": {
       "builtIn": false,
@@ -24,7 +96,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:33:10.735Z",
+      "updatedAt": "2026-12-15T07:34:11.320Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.35.1"
     },
@@ -38,7 +110,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:33:10.735Z",
+      "updatedAt": "2026-12-15T07:34:11.320Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "5.40.0"
     },
@@ -52,7 +124,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:33:10.735Z",
+      "updatedAt": "2026-12-15T07:34:11.320Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "1.9.116"
     },
@@ -67,7 +139,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:34:11.318Z",
+      "updatedAt": "2026-12-15T07:57:19.602Z",
       "updatedBy": "",
       "version": null
     },
@@ -81,7 +153,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:33:10.735Z",
+      "updatedAt": "2026-12-15T07:34:11.320Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.1"
     },
@@ -95,7 +167,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:33:10.735Z",
+      "updatedAt": "2026-12-15T07:34:11.320Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.12.2"
     },
@@ -110,30 +182,31 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:34:11.318Z",
+      "updatedAt": "2026-12-15T07:57:19.602Z",
       "updatedBy": "",
       "version": null
     },
     "dsh-plugin": {
       "builtIn": false,
       "displayName": "dsh-plugin",
-      "enabled": false,
+      "enabled": true,
       "id": "dsh-plugin",
-      "installSpec": "dsh-plugin@2.4.4",
+      "installSpec": "dsh-plugin@2.4.5",
       "name": "dsh-plugin",
       "origin": "npm",
       "pathOnly": false,
       "rows": [
         {
-          "enabled": false,
+          "enabled": true,
+          "entryId": "include:dsh-plugin",
           "moduleName": "dsh-plugin",
           "rowId": "dsh-plugin"
         }
       ],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:34:11.320Z",
+      "updatedAt": "2026-12-15T07:57:19.613Z",
       "updatedBy": "dev-ae436a50f8550219",
-      "version": "2.4.4"
+      "version": "2.4.5"
     },
     "dsh-qoder-connect": {
       "builtIn": false,
@@ -145,12 +218,12 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-15T07:33:10.735Z",
+      "updatedAt": "2026-12-15T07:34:11.320Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.16"
     }
   },
   "profile": "desktop",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T07:34:11.320Z"
+  "updatedAt": "2026-12-15T07:57:19.613Z"
 }
