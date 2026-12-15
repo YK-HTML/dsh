@@ -4,13 +4,13 @@
       "arch": "x64",
       "dshVersion": "0.2.2-rc.5",
       "id": "dev-ae436a50f8550219",
-      "lastCommit": "e06efc9169de3c273d0f589f883c2a13f0a92b55",
+      "lastCommit": "ea78faea949c2f6e42182d778ddf2016bf1a4b5c",
       "lastResult": "ok",
-      "lastSyncAt": "2026-12-05T02:07:09.953Z",
+      "lastSyncAt": "2026-12-15T07:26:29.136Z",
       "name": "K",
       "platform": "win32",
       "pluginVersion": "0.3.2",
-      "updatedAt": "2026-12-05T02:07:09.953Z"
+      "updatedAt": "2026-12-15T07:26:29.136Z"
     }
   ],
   "generator": {
@@ -19,9 +19,9 @@
   },
   "profiles": {
     "desktop": {
-      "pluginCount": 8
+      "pluginCount": 9
     }
   },
   "schemaVersion": 2,
-  "updatedAt": "2026-12-05T02:07:09.953Z"
+  "updatedAt": "2026-12-15T07:26:29.136Z"
 }

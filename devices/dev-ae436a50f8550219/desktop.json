@@ -1,5 +1,5 @@
 {
-  "baseCommit": "e06efc9169de3c273d0f589f883c2a13f0a92b55",
+  "baseCommit": "ea78faea949c2f6e42182d778ddf2016bf1a4b5c",
   "device": {
     "arch": "x64",
     "dshVersion": "0.2.2-rc.5",
@@ -19,7 +19,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.3",
       "versionPolicy": "track"
@@ -34,7 +34,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.33.0",
       "versionPolicy": "track"
@@ -42,16 +42,16 @@
     "dsh-connect-workbuddy": {
       "enabled": true,
       "id": "dsh-connect-workbuddy",
-      "installSpec": "dsh-connect-workbuddy@5.36.1",
+      "installSpec": "dsh-connect-workbuddy@5.39.1",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
-      "version": "5.36.1",
+      "version": "5.39.1",
       "versionPolicy": "track"
     },
     "dsh-cost-meter": {
@@ -64,7 +64,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "1.9.101",
       "versionPolicy": "track"
@@ -79,7 +79,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.3.4",
       "versionPolicy": "track"
@@ -94,7 +94,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.1",
       "versionPolicy": "track"
@@ -109,7 +109,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.11.1",
       "versionPolicy": "track"
@@ -124,9 +124,24 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.4.9",
+      "versionPolicy": "track"
+    },
+    "dsh-qoder-connect": {
+      "enabled": true,
+      "id": "dsh-qoder-connect",
+      "installSpec": "dsh-qoder-connect@0.2.16",
+      "origin": "npm",
+      "pinnedVersion": null,
+      "scope": {
+        "mode": "all"
+      },
+      "syncable": true,
+      "updatedAt": "2026-12-15T07:26:29.136Z",
+      "updatedBy": "dev-ae436a50f8550219",
+      "version": "0.2.16",
       "versionPolicy": "track"
     }
   },
@@ -137,8 +152,8 @@
   "status": {
     "lastError": null,
     "lastResult": "ok",
-    "lastSyncAt": "2026-12-05T02:07:09.953Z",
+    "lastSyncAt": "2026-12-15T07:26:29.136Z",
     "pendingActivation": []
   },
-  "updatedAt": "2026-12-05T02:07:09.953Z"
+  "updatedAt": "2026-12-15T07:26:29.136Z"
 }
