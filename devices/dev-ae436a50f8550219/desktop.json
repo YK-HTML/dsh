@@ -1,5 +1,5 @@
 {
-  "baseCommit": "ea78faea949c2f6e42182d778ddf2016bf1a4b5c",
+  "baseCommit": "8aab9fbf10e7da8c4f17ecac4a271da302bf8e24",
   "device": {
     "arch": "x64",
     "dshVersion": "0.2.2-rc.5",
@@ -19,7 +19,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:26:29.136Z",
+      "updatedAt": "2026-12-15T07:28:48.956Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.3",
       "versionPolicy": "track"
@@ -34,7 +34,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:26:29.136Z",
+      "updatedAt": "2026-12-15T07:28:48.956Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.33.0",
       "versionPolicy": "track"
@@ -49,24 +49,24 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:26:29.136Z",
+      "updatedAt": "2026-12-15T07:28:48.956Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "5.39.1",
       "versionPolicy": "track"
     },
     "dsh-cost-meter": {
-      "enabled": true,
+      "enabled": false,
       "id": "dsh-cost-meter",
-      "installSpec": "dsh-cost-meter@1.9.101",
+      "installSpec": "dsh-cost-meter@1.9.116",
       "origin": "npm",
       "pinnedVersion": null,
       "scope": {
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:26:29.136Z",
+      "updatedAt": "2026-12-15T07:28:48.956Z",
       "updatedBy": "dev-ae436a50f8550219",
-      "version": "1.9.101",
+      "version": "1.9.116",
       "versionPolicy": "track"
     },
     "dsh-genui": {
@@ -79,7 +79,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:26:29.136Z",
+      "updatedAt": "2026-12-15T07:28:48.956Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.3.4",
       "versionPolicy": "track"
@@ -94,7 +94,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:26:29.136Z",
+      "updatedAt": "2026-12-15T07:28:48.956Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.1",
       "versionPolicy": "track"
@@ -109,7 +109,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:26:29.136Z",
+      "updatedAt": "2026-12-15T07:28:48.956Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.11.1",
       "versionPolicy": "track"
@@ -124,7 +124,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:26:29.136Z",
+      "updatedAt": "2026-12-15T07:28:48.956Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.4.9",
       "versionPolicy": "track"
@@ -139,7 +139,7 @@
         "mode": "all"
       },
       "syncable": true,
-      "updatedAt": "2026-12-15T07:26:29.136Z",
+      "updatedAt": "2026-12-15T07:28:48.956Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.16",
       "versionPolicy": "track"
@@ -152,8 +152,8 @@
   "status": {
     "lastError": null,
     "lastResult": "ok",
-    "lastSyncAt": "2026-12-15T07:26:29.136Z",
+    "lastSyncAt": "2026-12-15T07:28:48.956Z",
     "pendingActivation": []
   },
-  "updatedAt": "2026-12-15T07:26:29.136Z"
+  "updatedAt": "2026-12-15T07:28:48.956Z"
 }

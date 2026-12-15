@@ -10,7 +10,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.3"
     },
@@ -24,27 +24,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.33.0"
     },
     "dsh-connect-workbuddy": {
       "builtIn": false,
-      "displayName": "dsh-connect-workbuddy",
       "enabled": true,
       "id": "dsh-connect-workbuddy",
       "installSpec": "dsh-connect-workbuddy@5.39.1",
       "name": "dsh-connect-workbuddy",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:dsh-connect-workbuddy",
-          "moduleName": "dsh-connect-workbuddy",
-          "rowId": "dsh-connect-workbuddy"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
@@ -52,17 +44,24 @@
     },
     "dsh-cost-meter": {
       "builtIn": false,
-      "enabled": true,
+      "displayName": "dsh-cost-meter",
+      "enabled": false,
       "id": "dsh-cost-meter",
-      "installSpec": "dsh-cost-meter@1.9.101",
+      "installSpec": "dsh-cost-meter@1.9.116",
       "name": "dsh-cost-meter",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [],
+      "rows": [
+        {
+          "enabled": false,
+          "moduleName": "dsh-cost-meter",
+          "rowId": "cost-meter"
+        }
+      ],
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:28:48.956Z",
       "updatedBy": "dev-ae436a50f8550219",
-      "version": "1.9.101"
+      "version": "1.9.116"
     },
     "dsh-genui": {
       "builtIn": false,
@@ -74,7 +73,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.3.4"
     },
@@ -88,7 +87,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.2.1"
     },
@@ -102,7 +101,7 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.11.1"
     },
@@ -116,27 +115,19 @@
       "pathOnly": false,
       "rows": [],
       "syncable": true,
-      "updatedAt": "2026-12-05T02:07:09.953Z",
+      "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
       "version": "0.4.9"
     },
     "dsh-qoder-connect": {
       "builtIn": false,
-      "displayName": "Qoder Connector",
       "enabled": true,
       "id": "dsh-qoder-connect",
       "installSpec": "dsh-qoder-connect@0.2.16",
       "name": "dsh-qoder-connect",
       "origin": "npm",
       "pathOnly": false,
-      "rows": [
-        {
-          "enabled": true,
-          "entryId": "include:llm-qoder",
-          "moduleName": "dsh-qoder-connect",
-          "rowId": "llm-qoder"
-        }
-      ],
+      "rows": [],
       "syncable": true,
       "updatedAt": "2026-12-15T07:26:29.136Z",
       "updatedBy": "dev-ae436a50f8550219",
@@ -145,5 +136,5 @@
   },
   "profile": "desktop",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T07:26:29.136Z"
+  "updatedAt": "2026-12-15T07:28:48.956Z"
 }
